@@ -1,1 +1,5 @@
-Welcome to the the-client-website wiki!
+# Welkom bij onze wiki
+
+Ons groepje bestaat uit : Abeer Younes en Akiko Schermer. In deze wiki laten we onze werkwijze zien en ons werkproces. Klik hieronder op de links om de verschillende werkprocessen te zien.
+
+1. 
