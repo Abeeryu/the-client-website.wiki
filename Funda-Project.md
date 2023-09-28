@@ -1,4 +1,4 @@
-Team Canvas:
+# Team Canvas:
 
 ![Funda Project (1)](https://github.com/Abeeryu/the-client-website/assets/144008500/3eb9c689-105b-4cb5-b548-4b2b6f0117a1)
 
