@@ -6,4 +6,4 @@ Ons groepje bestaat uit : Abeer Younes en Akiko Schermer. In deze wiki laten we 
 2. [Ontwerpen](https://github.com/Abeeryu/the-client-website/wiki/2.-Ontwerpen)
 3. [Bouwen](https://github.com/Abeeryu/the-client-website/wiki/3.-Bouwen)
 4. [Integreren](https://github.com/Abeeryu/the-client-website/wiki/4.-Integreren)
-5. [Test](https://github.com/Abeeryu/the-client-website/wiki/5.-Testen)
+5. [Testen](https://github.com/Abeeryu/the-client-website/wiki/5.-Testen)
